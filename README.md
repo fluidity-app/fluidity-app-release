@@ -45,7 +45,7 @@ The checksum confirms that a downloaded file matches the published artifact.
 Example checksum file:
 
 ```text
-fluidity-v1.2.3-windows-x64-exe-checksums.txt
+fluidity-v1.2.3-windows-x64-exe-checksum.txt
 ```
 
 Download the checksum file, then compare its value with the checksum generated
